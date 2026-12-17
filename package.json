@@ -1,0 +1,30 @@
+{
+  "name": "service-dashboard",
+  "version": "1.0.0",
+  "description": "Morning dashboard for service usage data",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "npm run build && node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@babel/runtime": "^8.1.8",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.0",
+    "@mui/icons-material": "6.4.12",
+    "@mui/material": "6.4.12",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "recharts": "2.15.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "6.4.1"
+  }
+}
